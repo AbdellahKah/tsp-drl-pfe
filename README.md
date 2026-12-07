@@ -134,4 +134,11 @@ Pour la correspondance entre les équations et le code : [docs/IMPLEMENTATION.md
 
 Le modèle est basé sur [Rintarooo/TSP_DRL_PtrNet](https://github.com/Rintarooo/TSP_DRL_PtrNet).
 
-Le mémoire complet est disponible dans [thesis/submitted_main.pdf](thesis/submitted_main.pdf).
+## Mémoire — version remise à l’encadrant (v1.3)
+
+- [PDF v1.3 (108 pages)](thesis/main.pdf)
+- [Source LaTeX complète et instructions de compilation](thesis/README.md)
+- [Archive v1.2 (PDF)](thesis/submitted_main.pdf)
+
+Compilation sous Linux : `cd thesis && bash build.sh`. Les figures, logos et la bibliographie sont inclus. Le PDF original remis à l’encadrant est préservé.
+

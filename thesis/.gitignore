@@ -1,0 +1,16 @@
+# Generated local LaTeX build products
+build-v1.3.*/
+*.aux
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.loa
+*.nlo
+*.nls
+*.ilg
+*.synctex.gz
+*.fdb_latexmk
+*.fls

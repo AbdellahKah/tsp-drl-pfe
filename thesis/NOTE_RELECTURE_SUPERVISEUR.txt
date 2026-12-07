@@ -1,0 +1,35 @@
+MÉMOIRE PFE — VERSION DE RELECTURE ENCADRANT (v1.3)
+
+OBJECTIF : cohérence scientifique, lisibilité et préparation de la transmission.
+
+MODIFICATIONS ÉDITORIALES
+1. Chapitre IV : résultats réordonnés chronologiquement, depuis les essais pilotes
+   jusqu'à l'évaluation indépendante v1.1 et l'extension inter-graines v1.2.
+   Aucun tableau statistique ni chiffre expérimental n'a été modifié.
+2. Ajout de transitions reliant la théorie (chapitre III), l'instanciation
+   mathématique (chapitre IV), les essais pilotes et l'évaluation principale.
+3. Discussion recentrée sur la lecture scientifique des résultats, le transfert
+   n=20 vers n=50/100 et le compromis qualité/temps, sans répéter les tableaux.
+4. Conclusion réorganisée en réponses aux trois questions de l'introduction.
+5. Correction de la liste des algorithmes, de l'entrée redondante de l'annexe
+   dans la table des matières, de la numérotation des sections annexes et
+   d'un label d'équation dupliqué.
+6. Douze extraits Python en annexe A réindentés et vérifiés syntaxiquement.
+   Les extraits sont explicitement qualifiés de pédagogiques : les résultats
+   expérimentaux ne sont PAS prétendus reproductibles avec ces seuls extraits.
+7. Retrait des points de suspension dans la dédicace et les remerciements.
+
+POINTS À CONFIRMER PAR L'AUTEUR AVANT DÉPÔT FINAL
+- Nom de l'encadrant, composition officielle du jury et date de soutenance
+  (ces champs n'ont PAS été inventés).
+- Personnalisation des remerciements.
+- Si le superviseur souhaite vérifier les résultats par réexécution, fournir
+  le vrai dépôt d'entraînement et les scripts d'évaluation : ce ZIP contient
+  les tableaux, manifests et données agrégées, mais pas leur code source complet.
+- Les quatre figures v1.1 demeurent des reconstructions à partir de données
+  récapitulatives arrondies : leur provenance est documentée dans les légendes.
+
+FICHIERS LIVRÉS
+- main.tex / main.pdf : manuscrit révisé et PDF compilé.
+- references.bib, images/, logos/, evidence/ : références et preuves inchangées.
+- annexe_extraits_python.py : concaténation des extraits pour contrôle syntaxique.
