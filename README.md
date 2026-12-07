@@ -6,7 +6,28 @@ L'approche utilise un **Pointer Network** avec encodeur-décodeur LSTM, entraîn
 
 Projet réalisé dans le cadre du Master Mathématiques Appliquées à la Faculté des Sciences et Techniques de Settat — Université Hassan Ier.
 
-## Installation
+## Mémoire — version v1.3 remise à l’encadrant
+
+**[Consulter le mémoire (PDF, 108 pages)](thesis/main.pdf)** · [Source LaTeX](thesis/main.tex) · [Instructions de compilation](thesis/README.md)
+
+La version de référence du mémoire est la v1.3 du 16 novembre 2026, confirmée comme celle transmise à l’encadrant. Le dossier `thesis/` contient le projet LaTeX complet : figures, logos, bibliographie BibTeX, fichier `.bbl` original et script de compilation. L’ancienne version v1.2 est conservée à titre d’archive ([PDF](thesis/submitted_main.pdf), [source](thesis/Memoire_PFE_multiseed_v1_2.tex)).
+
+### Compiler le mémoire sous Linux
+
+Avec TeX Live, pdfLaTeX et MakeIndex installés :
+
+~~~bash
+git clone https://github.com/AbdellahKah/tsp-drl-pfe.git
+cd tsp-drl-pfe/thesis
+sha256sum -c SHA256SUMS_v1_3.txt
+bash build.sh
+~~~
+
+Le script compile `main.tex` dans un dossier séparé `build-v1.3.*`, génère la nomenclature et vérifie les références et citations. Il préserve le PDF original de 108 pages. La recompilation peut produire une pagination différente selon la distribution TeX Live et les polices installées. Pour une modification dans TeXstudio, ouvrir `thesis/main.tex` (et non la source v1.2 archivée). Aucune dépendance Python ni GPU n’est nécessaire pour compiler le mémoire.
+
+**Validation :** les 21 fichiers du manifeste ont passé la vérification SHA-256 et la compilation a réussi sous Fedora le 7 décembre 2026. Voir [le commit de restauration](https://github.com/AbdellahKah/tsp-drl-pfe/commit/b375e2f9f1ea8112432dced29f9b369d43ad35ee).
+
+## Installation du code de recherche
 
 ~~~bash
 git clone https://github.com/AbdellahKah/tsp-drl-pfe.git
@@ -125,7 +146,7 @@ artifacts/           Résultats CSV et manifestes
 configs/             Paramètres expérimentaux
 tests/               Tests de cohérence et d'inférence
 docs/                Détails de l'implémentation et du protocole
-thesis/              Mémoire PDF et source LaTeX
+thesis/              Mémoire v1.3, source LaTeX complète et archive v1.2
 ~~~
 
 Pour la correspondance entre les équations et le code : [docs/IMPLEMENTATION.md](docs/IMPLEMENTATION.md). Pour la provenance des sources et des modifications : [docs/PROVENANCE.md](docs/PROVENANCE.md).
@@ -133,12 +154,3 @@ Pour la correspondance entre les équations et le code : [docs/IMPLEMENTATION.md
 ## Références
 
 Le modèle est basé sur [Rintarooo/TSP_DRL_PtrNet](https://github.com/Rintarooo/TSP_DRL_PtrNet).
-
-## Mémoire — version remise à l’encadrant (v1.3)
-
-- [PDF v1.3 (108 pages)](thesis/main.pdf)
-- [Source LaTeX complète et instructions de compilation](thesis/README.md)
-- [Archive v1.2 (PDF)](thesis/submitted_main.pdf)
-
-Compilation sous Linux : `cd thesis && bash build.sh`. Les figures, logos et la bibliographie sont inclus. Le PDF original remis à l’encadrant est préservé.
-
