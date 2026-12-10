@@ -154,3 +154,20 @@ Pour la correspondance entre les équations et le code : [docs/IMPLEMENTATION.md
 ## Références
 
 Le modèle est basé sur [Rintarooo/TSP_DRL_PtrNet](https://github.com/Rintarooo/TSP_DRL_PtrNet).
+
+## English research summary
+
+This Master's research investigates deep reinforcement learning for the Euclidean Traveling Salesperson Problem.
+
+The proposed approach uses an LSTM Pointer Network trained with REINFORCE and a learned baseline.
+
+The experimental protocol includes:
+
+- Three independent training runs on 20-city instances.
+- Evaluation on 20, 50 and 100-city problems.
+- Greedy and best-of-512 decoding.
+- Comparison with Nearest Neighbour, 2-opt and Ant Colony Optimization.
+
+The study examines solution quality, reproducibility and generalization to larger problem instances.
+
+The repository includes trained checkpoints, inference scripts, experimental results and the complete Master's thesis.
